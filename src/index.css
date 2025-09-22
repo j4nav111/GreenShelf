@@ -1,0 +1,5 @@
+/* Normalize-ish + base */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; color: #111827; }
+button { font-family: inherit; }
